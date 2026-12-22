@@ -1,0 +1,6 @@
+{
+  "name": "Ludo Classic",
+  "description": "A polished, mobile-first classic Ludo board game with local pass-and-play, smart computer opponents, and automatic progress saving.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
